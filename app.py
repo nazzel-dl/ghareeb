@@ -101,15 +101,15 @@ PAGE = r"""<!doctype html>
       radial-gradient(520px 320px at 0% 30%, rgba(251,191,36,.06), transparent 70%), var(--bg)}
   .wrap{max-width:640px;margin:0 auto}
   .hidden{display:none !important}
-  header{text-align:center;padding:12px 0 6px}
-  .mark{width:64px;height:64px;margin:0 auto 12px;border-radius:50%;display:flex;align-items:center;
+  header{text-align:center;padding:6px 0 4px}
+  .mark{width:54px;height:54px;margin:0 auto 10px;border-radius:50%;display:flex;align-items:center;
     justify-content:center;background:linear-gradient(180deg,var(--ind),var(--ind2));
     box-shadow:0 14px 34px rgba(124,140,255,.3);position:relative}
   .mark svg{width:30px;height:30px;stroke:#0a0c14;fill:none;stroke-width:2}
   .mark::after{content:"";position:absolute;inset:-7px;border-radius:50%;
     border:1px solid rgba(124,140,255,.4);animation:pulse 3s ease-in-out infinite}
   @keyframes pulse{0%,100%{transform:scale(1);opacity:.55}50%{transform:scale(1.08);opacity:.15}}
-  h1{margin:0;font-size:27px;letter-spacing:-.5px}
+  h1{margin:0;font-size:24px;letter-spacing:-.5px}
   h1 span{color:var(--ind)}
   .sub{margin:7px 0 0;color:var(--dim);font-size:13.5px;line-height:1.8}
   .drop{margin-top:18px;border:1.5px dashed #2c3350;border-radius:22px;padding:26px 18px;text-align:center;
@@ -154,6 +154,14 @@ PAGE = r"""<!doctype html>
   .sign{display:flex;gap:11px;align-items:flex-start;padding:13px 14px;border-radius:15px;
     background:var(--card);border:1px solid var(--line);font-size:13.5px;line-height:1.75}
   .sign .dot{width:9px;height:9px;border-radius:50%;background:var(--amber);flex:0 0 auto;margin-top:7px}
+  .note{margin:0 0 10px;color:var(--dim);font-size:12.5px;line-height:1.8}
+  .notice{margin:0 0 12px;padding:13px 15px;border-radius:16px;font-size:12.5px;line-height:1.85;
+    background:rgba(251,191,36,.08);border:1px solid rgba(251,191,36,.36);color:#f4e2b6}
+  .notice b{display:block;margin-bottom:6px;font-size:13px;color:var(--amber)}
+  .notice ul{margin:0;padding-inline-start:16px}
+  .notice li{margin:5px 0}
+  .prov .ico{background:rgba(251,191,36,.1);border-color:rgba(251,191,36,.3);color:#f4e2b6}
+  h3.first{margin-top:18px}
   .honest{margin-top:20px;padding:14px 15px;border-radius:18px;font-size:13px;line-height:1.95;
     background:rgba(124,140,255,.07);border:1px solid rgba(124,140,255,.26);color:#c7cdff}
   footer{margin-top:24px;text-align:center;color:var(--dim);font-size:12px;line-height:1.9}
@@ -167,9 +175,26 @@ PAGE = r"""<!doctype html>
     <p class="sub">حد بيكلمك ومش عارفه؟ ارفع صورته، وهنجهزلك بحث عكسي عنها، ومعاه علامات الحسابات المزيفة.</p>
   </header>
 
+  <h3 class="first">الطريقة الأولى: ارفع الصورة عند ياندكس بنفسك</h3>
+  <p class="note">الصورة بتروح لياندكس على طول من عندك، ومش بتتخزن عندنا خالص.</p>
+  <div class="links prov">
+    <a class="lnk" href="https://yandex.com/images/" target="_blank" rel="noopener">
+      <span class="ico">↗</span><span class="t"><b>Yandex Images</b><span>دوس على «Image search» وارفع الصورة هناك</span></span><span class="go">›</span></a>
+  </div>
+
+  <h3>الطريقة التانية: لينك مؤقت من عندنا (جوجل وياندكس)</h3>
+  <div class="notice" id="notice">
+    <b>اقرا ده قبل ما ترفع</b>
+    <ul>
+      <li>الصورة بتتمسح من عندنا بعد ١٠ دقايق، بس لما تفتح البحث اللينك المؤقت بيتبعت لجوجل وياندكس، وممكن هما يحتفظوا بنسخة عندهم.</li>
+      <li>متارفعش صورة خاصة أو حساسة.</li>
+      <li>لو البحث طلّع نتيجة، دي علامة تساعدك تسأل، مش دليل إن حد منتتحل شخصيتك. ولو مطلّعش نتيجة، ده مش معناه إن الشخص حقيقي.</li>
+    </ul>
+  </div>
+
   <section class="drop" id="drop">
     <div class="big"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M4 17l5-4 4 3 3-2 4 3"/></svg></div>
-    <p>اختار صورة من تلفونك (سكرين شوت أو صورة البروفايل).<br>مش بنحفظها على أي قرص، وبتتمسح بعد ١٠ دقايق.</p>
+    <p>اختار صورة من تلفونك (سكرين شوت أو صورة البروفايل).<br>هنحتفظ بيها في الذاكرة ١٠ دقايق بس، وبعدها بتتمسح.</p>
     <button type="button" class="pick" id="pick">اختار صورة</button>
     <input type="file" id="file" accept="image/jpeg,image/png,image/webp,image/gif">
   </section>
@@ -208,7 +233,7 @@ PAGE = r"""<!doctype html>
   <div class="honest">
     إحنا مش بنقولك مين صاحب الصورة، ولا بنجيب اسم ولا حسابات ولا أي بيانات عن الناس.
     اللي بيحصل بس إن صورتك بتتحفظ في ذاكرة السيرفر تحت لينك عشوائي، وبيتبني منه لينكات البحث العكسي.
-    الصورة بتتمسح بعد ١٠ دقايق أوتوماتيك، ومش بتتكتب على قرص ومش بتتبعت لأي مكان تاني.
+    الصورة بتتمسح بعد ١٠ دقايق أوتوماتيك، ومش بتتكتب على قرص. اللي بيتبعت برّه هو اللينك المؤقت، ولما تفتحه جوجل أو ياندكس بيسحبوا الصورة، وممكن يحتفظوا بنسخة عندهم.
   </div>
 
   <footer>
