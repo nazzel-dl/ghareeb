@@ -154,14 +154,14 @@ PAGE = r"""<!doctype html>
   .sign{display:flex;gap:11px;align-items:flex-start;padding:13px 14px;border-radius:15px;
     background:var(--card);border:1px solid var(--line);font-size:13.5px;line-height:1.75}
   .sign .dot{width:9px;height:9px;border-radius:50%;background:var(--amber);flex:0 0 auto;margin-top:7px}
-  .note{margin:0 0 10px;color:var(--dim);font-size:12.5px;line-height:1.8}
-  .notice{margin:0 0 12px;padding:13px 15px;border-radius:16px;font-size:12.5px;line-height:1.85;
+  .note{margin:0 0 8px;color:var(--dim);font-size:12.5px;line-height:1.8}
+  .notice{margin:0 0 12px;padding:11px 14px;border-radius:16px;font-size:12.5px;line-height:1.72;
     background:rgba(251,191,36,.08);border:1px solid rgba(251,191,36,.36);color:#f4e2b6}
   .notice b{display:block;margin-bottom:6px;font-size:13px;color:var(--amber)}
   .notice ul{margin:0;padding-inline-start:16px}
-  .notice li{margin:5px 0}
+  .notice li{margin:4px 0}
   .prov .ico{background:rgba(251,191,36,.1);border-color:rgba(251,191,36,.3);color:#f4e2b6}
-  h3.first{margin-top:18px}
+  h3.first{margin-top:12px}
   .honest{margin-top:20px;padding:14px 15px;border-radius:18px;font-size:13px;line-height:1.95;
     background:rgba(124,140,255,.07);border:1px solid rgba(124,140,255,.26);color:#c7cdff}
   footer{margin-top:24px;text-align:center;color:var(--dim);font-size:12px;line-height:1.9}
@@ -188,7 +188,7 @@ PAGE = r"""<!doctype html>
     <ul>
       <li>الصورة بتتمسح من عندنا بعد ١٠ دقايق، بس لما تفتح البحث اللينك المؤقت بيتبعت لجوجل وياندكس، وممكن هما يحتفظوا بنسخة عندهم.</li>
       <li>متارفعش صورة خاصة أو حساسة.</li>
-      <li>لو البحث طلّع نتيجة، دي علامة تساعدك تسأل، مش دليل إن حد منتتحل شخصيتك. ولو مطلّعش نتيجة، ده مش معناه إن الشخص حقيقي.</li>
+      <li>لو البحث طلّع نتيجة، دي علامة تساعدك تسأل، مش دليل إن حد بينتحل شخصيتك. ولو مطلّعش نتيجة، ده مش معناه إن الشخص حقيقي.</li>
     </ul>
   </div>
 
